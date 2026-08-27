@@ -1,0 +1,23 @@
+#WED DEVELOPMENT SYLLIBUS #
+
+module 1 
+
+introduction anatomy of a web page
+structure of web page 
+basic tags 
+meta tags and there impacts in search engine
+HTML elements
+HTML headings 
+HTML paragraph
+HTML lists 
+HTML hyper link 
+HTML tables 
+HTML images 
+HTML high frame 
+html block and inline
+   HMTL file 
+basic tags of html
+html file forms and attributes
+html input types and attributes
+html file mutil media support audio and video controls
+tolls for web design

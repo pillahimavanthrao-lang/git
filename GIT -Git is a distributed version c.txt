@@ -1,0 +1,11 @@
+GIT :-Git is a distributed version control system that tracks changes in code , allowing multiple developers to collaborate efficiently.
+
+USES:- software development , project management , tracking versions.
+
+WHAT IS GIT HUB ? :- Git hub is a cloud-based platform that hosts git repositories , enabling developers to collaboration , manage codes and track changes efficiently.
+
+DIFF B/W GIT AND GIT HUB :-
+
+GIT:- git works locally to track the changes in folders and files . helps in organizing the code with the help of branches.
+
+GIT HUB:- A cloud platform that hosts the local repo online . so that anyone with repo link can access the project and contribute changes.
